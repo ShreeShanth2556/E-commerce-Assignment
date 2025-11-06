@@ -1,0 +1,28 @@
+:root{
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --muted: #666;
+  --accent: #3b82f6; /* soft blue */
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:#222}
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.app header, .navbar{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.navbar .links button{margin-left:10px;border:0;background:none;cursor:pointer}
+.card{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 4px 14px rgba(20,30,50,0.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.product-image{height:160px;background:#eef2ff;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:cover}
+.product-title{font-weight:600;margin-top:8px}
+.small{font-size:0.9rem;color:var(--muted)}
+.price{font-weight:700;margin-top:6px}
+.button{background:var(--accent);color:white;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+.btn-ghost{background:transparent;border:1px solid #e6e9ef;padding:6px 10px;border-radius:8px;cursor:pointer}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+input, textarea{padding:8px;border-radius:8px;border:1px solid #e6e9ef;width:100%}
+.form-row{margin-bottom:10px}
+.navbar{background:transparent;padding:12px 0}
+.nav-left{display:flex;gap:12px;align-items:center}
+.brand{font-weight:700;color:var(--accent)}
+@media (max-width:600px){ .grid{grid-template-columns:repeat(2,1fr)} }
